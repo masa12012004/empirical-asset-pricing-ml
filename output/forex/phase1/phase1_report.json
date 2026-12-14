@@ -1,0 +1,18 @@
+{
+  "raw_rows": 28514,
+  "assets_raw": 11,
+  "dropped_bad_ohlc": 0,
+  "winsorised_daily_returns": 3,
+  "periods_dropped_thin": 0,
+  "asset_class": "forex",
+  "frequency": "W-FRI",
+  "assets_final": 11,
+  "periods": 521,
+  "panel_rows": 5731,
+  "date_min": "2016-08-14",
+  "date_max": "2026-08-02",
+  "rf_period": 0.0,
+  "mean_exret": 0.00030509317577634795,
+  "sd_exret": 0.012199107405647424,
+  "missing_exret": 11
+}

@@ -1,0 +1,495 @@
+{
+  "asset_class": "stocks",
+  "n_features": 168,
+  "n_features_ols3": 21,
+  "splits": [
+    {
+      "refit": 0,
+      "train_end": "2021-08-31",
+      "val_range": [
+        "2021-09-30",
+        "2023-07-31"
+      ],
+      "test_range": [
+        "2023-08-31",
+        "2024-07-31"
+      ]
+    },
+    {
+      "refit": 1,
+      "train_end": "2022-08-31",
+      "val_range": [
+        "2022-09-30",
+        "2024-07-31"
+      ],
+      "test_range": [
+        "2024-08-31",
+        "2025-07-31"
+      ]
+    },
+    {
+      "refit": 2,
+      "train_end": "2023-08-31",
+      "val_range": [
+        "2023-09-30",
+        "2025-07-31"
+      ],
+      "test_range": [
+        "2025-08-31",
+        "2026-07-31"
+      ]
+    },
+    {
+      "refit": 3,
+      "train_end": "2024-08-31",
+      "val_range": [
+        "2024-09-30",
+        "2026-07-31"
+      ],
+      "test_range": [
+        "2026-08-31",
+        "2026-08-31"
+      ]
+    }
+  ],
+  "test_obs": 3574,
+  "test_periods": 37,
+  "chosen_hyperparameters": {
+    "OLS+H": {
+      "refit0": {
+        "params": {},
+        "val_mse": 0.010153953103556443,
+        "fit_seconds": 0.6
+      },
+      "refit1": {
+        "params": {},
+        "val_mse": 0.009873920631958666,
+        "fit_seconds": 0.8
+      },
+      "refit2": {
+        "params": {},
+        "val_mse": 0.008571574348377659,
+        "fit_seconds": 0.7
+      },
+      "refit3": {
+        "params": {},
+        "val_mse": 0.00843227216158747,
+        "fit_seconds": 0.9
+      }
+    },
+    "OLS3+H": {
+      "refit0": {
+        "params": {},
+        "val_mse": 0.00995552311001065,
+        "fit_seconds": 0.1
+      },
+      "refit1": {
+        "params": {},
+        "val_mse": 0.009722893307207001,
+        "fit_seconds": 0.1
+      },
+      "refit2": {
+        "params": {},
+        "val_mse": 0.008387509525113829,
+        "fit_seconds": 0.1
+      },
+      "refit3": {
+        "params": {},
+        "val_mse": 0.00817086535489687,
+        "fit_seconds": 0.1
+      }
+    },
+    "PLS": {
+      "refit0": {
+        "params": {
+          "k": 1
+        },
+        "val_mse": 0.009786543725221556,
+        "fit_seconds": 0.6
+      },
+      "refit1": {
+        "params": {
+          "k": 6
+        },
+        "val_mse": 0.009098628724044093,
+        "fit_seconds": 0.6
+      },
+      "refit2": {
+        "params": {
+          "k": 1
+        },
+        "val_mse": 0.008133728935378037,
+        "fit_seconds": 0.5
+      },
+      "refit3": {
+        "params": {
+          "k": 1
+        },
+        "val_mse": 0.008484930791660988,
+        "fit_seconds": 0.5
+      }
+    },
+    "PCR": {
+      "refit0": {
+        "params": {
+          "k": 15
+        },
+        "val_mse": 0.009733586737449687,
+        "fit_seconds": 0.2
+      },
+      "refit1": {
+        "params": {
+          "k": 3
+        },
+        "val_mse": 0.009062364611050972,
+        "fit_seconds": 0.3
+      },
+      "refit2": {
+        "params": {
+          "k": 3
+        },
+        "val_mse": 0.008135245822523023,
+        "fit_seconds": 0.2
+      },
+      "refit3": {
+        "params": {
+          "k": 15
+        },
+        "val_mse": 0.008401159491976602,
+        "fit_seconds": 0.2
+      }
+    },
+    "ENet+H": {
+      "refit0": {
+        "params": {
+          "lam": 0.001
+        },
+        "val_mse": 0.009939664580762892,
+        "fit_seconds": 1.5
+      },
+      "refit1": {
+        "params": {
+          "lam": 0.001
+        },
+        "val_mse": 0.009685239319146619,
+        "fit_seconds": 1.8
+      },
+      "refit2": {
+        "params": {
+          "lam": 0.1
+        },
+        "val_mse": 0.008397310665544297,
+        "fit_seconds": 1.4
+      },
+      "refit3": {
+        "params": {
+          "lam": 0.01
+        },
+        "val_mse": 0.008147956575435652,
+        "fit_seconds": 1.2
+      }
+    },
+    "GLM+H": {
+      "refit0": {
+        "params": {
+          "lam": 0.1
+        },
+        "val_mse": 0.009830180685492653,
+        "fit_seconds": 9.9
+      },
+      "refit1": {
+        "params": {
+          "lam": 0.1
+        },
+        "val_mse": 0.00913027534764421,
+        "fit_seconds": 11.2
+      },
+      "refit2": {
+        "params": {
+          "lam": 0.01
+        },
+        "val_mse": 0.008043763017876458,
+        "fit_seconds": 10.7
+      },
+      "refit3": {
+        "params": {
+          "lam": 0.01
+        },
+        "val_mse": 0.008093117355427852,
+        "fit_seconds": 12.2
+      }
+    },
+    "RF": {
+      "refit0": {
+        "params": {
+          "d": 2,
+          "mf": 0.1
+        },
+        "val_mse": 0.00984209727561337,
+        "fit_seconds": 27.5
+      },
+      "refit1": {
+        "params": {
+          "d": 6,
+          "mf": 0.3
+        },
+        "val_mse": 0.00910245128837072,
+        "fit_seconds": 40.6
+      },
+      "refit2": {
+        "params": {
+          "d": 3,
+          "mf": 0.1
+        },
+        "val_mse": 0.008104753435452734,
+        "fit_seconds": 36.4
+      },
+      "refit3": {
+        "params": {
+          "d": 4,
+          "mf": 0.1
+        },
+        "val_mse": 0.008209483145500778,
+        "fit_seconds": 47.5
+      }
+    },
+    "GBRT+H": {
+      "refit0": {
+        "params": {
+          "n": 200,
+          "d": 1,
+          "lr": 0.01
+        },
+        "val_mse": 0.009821184726062313,
+        "fit_seconds": 11.3
+      },
+      "refit1": {
+        "params": {
+          "n": 500,
+          "d": 2,
+          "lr": 0.01
+        },
+        "val_mse": 0.008959367740736504,
+        "fit_seconds": 12.9
+      },
+      "refit2": {
+        "params": {
+          "n": 500,
+          "d": 1,
+          "lr": 0.01
+        },
+        "val_mse": 0.00806337213368416,
+        "fit_seconds": 13.7
+      },
+      "refit3": {
+        "params": {
+          "n": 500,
+          "d": 1,
+          "lr": 0.01
+        },
+        "val_mse": 0.008007233109122585,
+        "fit_seconds": 16.2
+      }
+    },
+    "NN1": {
+      "refit0": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.012931629713797054,
+        "fit_seconds": 42.1
+      },
+      "refit1": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.010673166195783089,
+        "fit_seconds": 65.0
+      },
+      "refit2": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.010661533636514217,
+        "fit_seconds": 51.2
+      },
+      "refit3": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.011996814498061692,
+        "fit_seconds": 53.4
+      }
+    },
+    "NN2": {
+      "refit0": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.011697278350178484,
+        "fit_seconds": 45.0
+      },
+      "refit1": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.009916706724796422,
+        "fit_seconds": 43.4
+      },
+      "refit2": {
+        "params": {
+          "a": 0.001,
+          "lr": 0.01
+        },
+        "val_mse": 0.009144483109747211,
+        "fit_seconds": 43.3
+      },
+      "refit3": {
+        "params": {
+          "a": 0.001,
+          "lr": 0.01
+        },
+        "val_mse": 0.010466410739689711,
+        "fit_seconds": 55.1
+      }
+    },
+    "NN3": {
+      "refit0": {
+        "params": {
+          "a": 0.001,
+          "lr": 0.01
+        },
+        "val_mse": 0.010559405014747184,
+        "fit_seconds": 32.3
+      },
+      "refit1": {
+        "params": {
+          "a": 1e-05,
+          "lr": 0.01
+        },
+        "val_mse": 0.009451859981740439,
+        "fit_seconds": 28.6
+      },
+      "refit2": {
+        "params": {
+          "a": 0.001,
+          "lr": 0.01
+        },
+        "val_mse": 0.008305216280858632,
+        "fit_seconds": 30.5
+      },
+      "refit3": {
+        "params": {
+          "a": 1e-05,
+          "lr": 0.01
+        },
+        "val_mse": 0.008730837863679378,
+        "fit_seconds": 52.9
+      }
+    },
+    "NN4": {
+      "refit0": {
+        "params": {
+          "a": 0.001,
+          "lr": 0.01
+        },
+        "val_mse": 0.011126952343483432,
+        "fit_seconds": 38.7
+      },
+      "refit1": {
+        "params": {
+          "a": 1e-05,
+          "lr": 0.01
+        },
+        "val_mse": 0.00924730020362627,
+        "fit_seconds": 34.2
+      },
+      "refit2": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.008424499710594334,
+        "fit_seconds": 39.5
+      },
+      "refit3": {
+        "params": {
+          "a": 1e-05,
+          "lr": 0.01
+        },
+        "val_mse": 0.008447951780946731,
+        "fit_seconds": 43.2
+      }
+    },
+    "NN5": {
+      "refit0": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.010019403577762423,
+        "fit_seconds": 33.5
+      },
+      "refit1": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.009171025036161006,
+        "fit_seconds": 29.4
+      },
+      "refit2": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.008049831194401566,
+        "fit_seconds": 33.4
+      },
+      "refit3": {
+        "params": {
+          "a": 0.1,
+          "lr": 0.01
+        },
+        "val_mse": 0.008302793039284368,
+        "fit_seconds": 54.2
+      }
+    }
+  },
+  "seconds_per_model": {
+    "OLS+H": 3.1,
+    "OLS3+H": 0.4,
+    "PLS": 2.1,
+    "PCR": 1.0,
+    "ENet+H": 5.8,
+    "GLM+H": 44.0,
+    "RF": 152.0,
+    "GBRT+H": 54.1,
+    "NN1": 211.8,
+    "NN2": 186.7,
+    "NN3": 144.2,
+    "NN4": 155.5,
+    "NN5": 150.6
+  },
+  "r2_oos_percent": {
+    "OLS+H": -2.1518,
+    "OLS3+H": 0.0921,
+    "PLS": -2.5316,
+    "PCR": -0.4592,
+    "ENet+H": -0.2724,
+    "GLM+H": 2.409,
+    "RF": -1.7858,
+    "GBRT+H": 5.5888,
+    "NN1": -20.6116,
+    "NN2": -6.6026,
+    "NN3": -3.3079,
+    "NN4": -0.754,
+    "NN5": 2.9438
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "raw_rows": 227427,
+  "assets_raw": 100,
+  "dropped_bad_ohlc": 0,
+  "winsorised_daily_returns": 23,
+  "periods_dropped_thin": 0,
+  "asset_class": "stocks",
+  "frequency": "ME",
+  "assets_final": 100,
+  "periods": 120,
+  "panel_rows": 11008,
+  "date_min": "2016-10-31",
+  "date_max": "2026-09-30",
+  "rf_period": 0.00526169427684775,
+  "mean_exret": 0.012766106840057839,
+  "sd_exret": 0.10604255662812331,
+  "missing_exret": 90
+}
